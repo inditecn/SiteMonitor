@@ -1,0 +1,14 @@
+# 本地数据，不纳入版本管理
+sites.json
+.cache/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+
+# 系统 / 编辑器
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.lnk

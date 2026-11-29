@@ -1,0 +1,26 @@
+{
+  "interval": 30,
+  "timeout": 8,
+  "topmost": true,
+  "mini": false,
+  "mini_vertical": false,
+  "pos": null,
+  "sites": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com"
+    },
+    {
+      "name": "百度",
+      "url": "https://www.baidu.com"
+    },
+    {
+      "name": "哔哩哔哩",
+      "url": "https://www.bilibili.com"
+    },
+    {
+      "name": "Cloudflare",
+      "url": "https://www.cloudflare.com"
+    }
+  ]
+}
